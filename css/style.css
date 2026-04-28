@@ -1,0 +1,445 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+    font-family: Georgia, serif;
+    background-color: black; /* fondo negro */
+    color: white; /* texto blanco */
+    text-align: center;
+    overflow: hidden;
+}
+
+footer {
+    background-color: black;
+    color: gold;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* NAV */
+nav {
+    background-color: rgb(46, 46, 46);
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+    color: gold; /* amarillo */
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+.banner {
+    margin: 0;
+    padding: 0;
+}
+
+.banner img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+header p {
+    margin-top: 10px;
+    color: white;
+}
+
+.home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.home img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+
+.intro p {
+    color: gold;
+}
+
+
+section {
+    padding: 60px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* dos columnas */
+    gap: 20px;
+    justify-items: center;
+}
+
+.personsjesdetalles {
+   padding: 10px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    row-gap: 20px;
+    justify-items: center;
+}
+
+/* TITULOS */
+h2 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+section a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border: 1px solid gold;
+    text-decoration: none;
+    color: gold;
+}
+
+section a:hover {
+    background-color: gold;
+    color: black;
+}
+
+
+.cuadro {
+    border: 1px solid #333;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    display: flex;
+    align-items: left;
+    gap: 20px;
+    background-color: #111;
+    text-align: left;
+}
+
+.cuadro img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+
+.actor {
+    font-size: 14px;
+    color: #ccc;
+    margin: 5px 0;
+    text-align: left;
+}
+
+footer {
+    background-color: black;
+    color: gold;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.titulos{
+    text-align: center;
+    margin: px 0;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 40px;
+}
+
+form {
+    max-width: 400px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    padding: 10px;
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px;
+    padding: 40px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 200px; 
+    
+    object-fit: cover; 
+    border: 1px solid #333;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: black; /* fondo negro */
+    color: white; /* texto blanco */
+    text-align: center;
+    overflow: hidden;
+}
+
+
+nav {
+    background-color: rgb(46, 46, 46);
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+    color: gold; /* amarillo */
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+header {
+    height: 50vh;
+    background-image: url(../img/NYC\ at\ night.jpeg);
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+    color: gold;
+}
+
+header p {
+    margin-top: 10px;
+    color: white;
+}
+
+section {
+    padding: 60px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* dos columnas */
+    gap: 20px;
+    justify-items: center;
+}
+
+.personsjesdetalles {
+   padding: 10px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    row-gap: 20px;
+    justify-items: center;
+}
+
+
+h2 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+section a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border: 1px solid gold;
+    text-decoration: none;
+    color: gold;
+}
+
+section a:hover {
+    background-color: gold;
+    color: black;
+}
+
+
+.cuadro {
+    border: 1px solid #333;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    display: flex;
+    align-items: left;
+    gap: 20px;
+    background-color: #111;
+    text-align: left;
+}
+
+.cuadro img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+
+.actor {
+    font-size: 14px;
+    color: #ccc;
+    margin: 5px 0;
+    text-align: left;
+}
+
+
+
+.titulos{
+    text-align: center;
+    margin: px 0;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 40px;
+}
+
+form {
+    max-width: 400px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    padding: 10px;
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px;
+    padding: 40px;
+}
+
+.galeria img {
+    width: 100%;
+    height: auto;
+    object-fit: contain; 
+    border: 1px solid #333;
+    padding: 5px;
+}
+
+.contenedor-envio-escandalo{
+    display: flex; 
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.caja-envio-escandalo {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border: 1px solid gold;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.caja-envio-escandalo input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+    background: black;
+    color: white;
+    align-items: center;
+}
+
+.caja-envio-escandalo button {
+    width: 100%;
+    padding: 10px;
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.caja-envio-escandalo button:hover {
+    opacity: 0.8;
+}
+
+/* EPISODIOS */
+.episodios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.episodios .cuadro {
+    width: 100%;
+    max-width: 600px;
+}
+
+iframe, video {
+    max-width: 100%;
+    margin-top: 15px;
+}
+
+.intro {
+    display: block;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.home-grid{
+    width: 100%;
+    height: 200px; 
+     
+}
